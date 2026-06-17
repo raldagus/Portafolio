@@ -1,0 +1,23 @@
+/* ═══════════════════════════════════════
+   PORTAFOLIO — AGUSTINA LEIVA DAZA
+   skills.css · Ventana de habilidades
+   ═══════════════════════════════════════ */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap:    0.6rem;
+  margin: 1.5rem 0;
+}
+
+.skill-tag {
+  font-size:      0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color:          var(--accent);
+  border:         1px solid rgba(200,169,110,0.25);
+  padding:        0.5rem 0.7rem;
+  border-radius:  2px;
+  text-align:     center;
+  background:     var(--accent-dim);
+}

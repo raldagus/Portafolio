@@ -1,0 +1,103 @@
+/* ═══════════════════════════════════════
+   PORTAFOLIO — AGUSTINA LEIVA DAZA
+   modals.css · Overlay y ventanas emergentes
+   ═══════════════════════════════════════ */
+
+/* ─── OVERLAY (fondo oscurecido) ─── */
+#overlay {
+  display: none;
+  position: fixed; inset: 0; z-index: 100;
+  background:          rgba(10,10,15,0.85);
+  backdrop-filter:     blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  align-items:         center;
+  justify-content:     center;
+  padding:             2rem;
+  animation:           fadeIn 0.3s ease;
+}
+
+#overlay.visible { display: flex; }
+
+/* ─── PANEL MODAL BASE ─── */
+.modal {
+  display: none;
+  position:    relative;
+  width:       100%;
+  max-width:   700px;
+  max-height:  85vh;
+  overflow-y:  auto;
+  background:  #0e0e15;
+  border:      1px solid var(--border-hover);
+  border-radius: 3px;
+  padding:     3rem;
+  animation:   slideUp 0.35s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+.modal.active { display: block; }
+
+/* ─── BOTÓN CERRAR ─── */
+.modal-close {
+  position:       absolute;
+  top:            1.5rem;
+  right:          1.5rem;
+  background:     none;
+  border:         1px solid var(--border);
+  font-family:    var(--mono);
+  font-size:      0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color:          var(--text-muted);
+  cursor:         pointer;
+  padding:        0.4rem 0.8rem;
+  border-radius:  2px;
+  transition:     all 0.2s;
+}
+
+.modal-close:hover {
+  color:        var(--accent);
+  border-color: var(--accent);
+}
+
+/* ─── TIPOGRAFÍA INTERNA ─── */
+.modal h2 {
+  font-family:    var(--serif);
+  font-size:      2.2rem;
+  font-weight:    300;
+  letter-spacing: 0.03em;
+  color:          var(--text);
+  margin-bottom:  0.4rem;
+}
+
+.modal h2 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.modal .section-line {
+  width:         40px;
+  height:        1px;
+  background:    var(--accent);
+  margin-bottom: 2rem;
+  opacity:       0.6;
+}
+
+.modal p,
+.modal li {
+  font-size:     0.82rem;
+  line-height:   1.9;
+  color:         var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.modal ul { list-style: none; }
+.modal ul li::before { content: "— "; color: var(--accent); }
+
+/* ─── SCROLLBAR PERSONALIZADO ─── */
+.modal::-webkit-scrollbar       { width: 4px; }
+.modal::-webkit-scrollbar-track { background: transparent; }
+.modal::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 2px; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 600px) {
+  .modal { padding: 2rem 1.5rem; }
+}

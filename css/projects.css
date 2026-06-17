@@ -1,0 +1,75 @@
+/* ═══════════════════════════════════════
+   PORTAFOLIO — AGUSTINA LEIVA DAZA
+   projects.css · Ventana de proyectos
+   ═══════════════════════════════════════ */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap:        1rem;
+  margin-top: 1.5rem;
+}
+
+.project-card {
+  border:        1px solid var(--border);
+  border-radius: 2px;
+  padding:       1.4rem;
+  transition:    border-color 0.25s;
+  background:    var(--surface);
+}
+
+.project-card:hover {
+  border-color: var(--border-hover);
+}
+
+.project-card h3 {
+  font-family:   var(--serif);
+  font-size:     1.15rem;
+  font-weight:   400;
+  color:         var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.project-card p {
+  font-size:     0.75rem;
+  line-height:   1.7;
+  color:         var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.project-tags {
+  display:       flex;
+  flex-wrap:     wrap;
+  gap:           0.35rem;
+  margin-bottom: 1rem;
+}
+
+.project-tag {
+  font-size:      0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color:          var(--text-muted);
+  border:         1px solid var(--border);
+  padding:        0.25rem 0.55rem;
+  border-radius:  2px;
+}
+
+.project-link {
+  font-size:      0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color:          var(--accent);
+  text-decoration: none;
+  border-bottom:  1px solid rgba(200,169,110,0.3);
+  padding-bottom: 2px;
+  transition:     border-color 0.2s;
+}
+
+.project-link:hover {
+  border-color: var(--accent);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 600px) {
+  .projects-grid { grid-template-columns: 1fr; }
+}
