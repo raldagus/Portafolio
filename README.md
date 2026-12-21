@@ -35,5 +35,5 @@ Portafolio/
 ## Contacto
 
 - Email: [raldagus98@gmail.com](mailto:raldagus98@gmail.com)
-- LinkedIn: [rocio-agustina-leiva-daza](https://www.linkedin.com/in/rocio-agustina-leiva-daza-587085273)
+- LinkedIn: [rocio-agustina-leiva-daza](https://www.linkedin.com/in/raldagus)
 - GitHub: [github.com/raldagus](https://github.com/raldagus)
