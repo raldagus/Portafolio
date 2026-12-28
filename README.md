@@ -4,7 +4,7 @@ Portafolio personal desarrollado con HTML, CSS y JavaScript vanilla. Presenta mi
 
 ## Demo
 
-> Desplegá el `index.html` en cualquier servidor estático (GitHub Pages, Vercel, Netlify, etc.)
+[portafolio-gamma-two-53.vercel.app](https://portafolio-gamma-two-53.vercel.app/)
 
 ## Tecnologías
 
@@ -28,12 +28,11 @@ Portafolio/
 │   ├── background.js
 │   ├── modals.js
 │   └── contact.js
-├── public/
 └── index.html
 ```
 
 ## Contacto
 
 - Email: [raldagus98@gmail.com](mailto:raldagus98@gmail.com)
-- LinkedIn: [rocio-agustina-leiva-daza](https://www.linkedin.com/in/rocio-agustina-leiva-daza-587085273)
+- LinkedIn: [raldagus](https://www.linkedin.com/in/raldagus)
 - GitHub: [github.com/raldagus](https://github.com/raldagus)
